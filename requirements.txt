@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+openai
+streamlit
+ddgs
+pypdf2
+python-dotenv
+azure-ai-inference
